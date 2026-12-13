@@ -1,17 +1,17 @@
 ﻿class Writecode < Formula
   desc "Cross-platform code writer, runner, and GUI setup wizard"
-  homepage "https://github.com"
+  homepage "https://github.com/Parthiv-design/write-code"
   version "1.0.3"
   license "MIT"
 
   on_macos do
-    url "https://github.com"
-    sha256 "af5ae59df1038e6e7b9603a5ffd33ab85e167516b04cd2bdc829ceebefdf9aa4"
+    url "https://github.com/Parthiv-design/write-code/releases/download/v1.0.3/WriteCode-macOS-Universal.tar.gz"
+    sha256 "8d0207589a48253020f35e83a3c257a812a294c4f6a831b3de2550649bd40c45"
   end
 
   on_linux do
-    url "https://github.com"
-    sha256 "e7e229e31a2fbce296976e583032e1990ffebfd9caa445c938b2f4d38e0f7fc4"
+    url "https://github.com/Parthiv-design/write-code/releases/download/v1.0.3/WriteCode-Linux-x64.tar.gz"
+    sha256 "c794501f2341e4f51c8a9167ae620c0e7613170d2d385b08d71b7cd5dc17318d"
   end
 
   def install
